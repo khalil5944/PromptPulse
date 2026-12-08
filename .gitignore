@@ -1,0 +1,32 @@
+
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+
+# Spring Boot configurations
+**/application.properties
+**/application-local.properties
+!**/application.properties.example
+
+# Maven
+**/target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Node.js
+**/node_modules/
+**/dist/
+**/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
